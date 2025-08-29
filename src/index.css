@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: Aileron;
+    src: url("../src/assets/fonts/Aileron-Regular.otf");
+}
+
+@font-face {
+    font-family: Gilroy;
+    src: url("../src/assets/fonts/Gilroy-Regular.ttf");
+}
+
+@theme{
+    --font-aileron: Aileron, "sans-serif";
+}
+
+@theme{
+    --font-gilroy: Gilroy, "sans-serif";
+}

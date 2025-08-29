@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14.78 23.27">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #eda20a;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <circle class="cls-1" cx="7.39" cy="5.22" r="5.22"/>
+      <path class="cls-1" d="M14.78,15.89c-4.08-4.08-10.7-4.08-14.78,0l7.39,7.39,6.7-6.7"/>
+    </g>
+  </g>
+</svg>
